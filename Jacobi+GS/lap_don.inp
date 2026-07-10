@@ -1,0 +1,18 @@
+# Dang chuan X = C X + D
+# Dong 1: n m eps [auto|inf|1]
+3 1 1e-6 auto
+
+# Ma tran C
+0    0.10 0.20
+0.10 0    0.10
+0.20 0.10 0
+
+# Ma tran D
+1
+2
+3
+
+# X0
+0
+0
+0

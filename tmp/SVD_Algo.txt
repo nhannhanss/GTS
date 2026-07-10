@@ -1,0 +1,78 @@
+Một  ma  trận  bất  kì  luôn  phân  tích  thành  tích  3  ma  trận  đó  là:  2  ma  trận  trực 
+giao, 1 ma trận đường chéo. 
+
+Bước 1: Tính 𝐴𝑇, 𝐴𝑇𝐴 và 𝐴𝐴𝑇 
+Bước 2: Xác định trị riêng của ma trận 𝐴𝑇𝐴 => Các giá trị kì dị ma trận 𝐴 
+Với mỗi giá trị riêng 𝜆𝑖 của ma trận ta tìm được giá trị kì dị của ma trận 
+ 𝜎𝑖 = √𝜆𝑖  
+
+Bước 3: Xây dựng ma trận Ʃ 
+
+Từ các giá trị 𝜎𝑖 ta tìm được ma trận Ʃ = [
+
+𝜎1 ⋯ 0
+⋮
+⋱
+⋮
+0 ⋯ 𝜎𝑟
+
+] 
+
+Tùy thuộc kích thước ma trận A ta chia Ʃ thành 2 dạng :  
+
+⋱
+
+Ʃ = [
+
+𝜎1 ⋯ 0 ⋯ 0
+⋮
+⋮ ⋱ 0
+0 ⋯ 𝜎𝑟 ⋯ 0
+𝜎1 ⋯ 0
+⋱
+⋮
+⋮
+⋯
+𝜎𝑟
+0
+⋱
+⋮
+⋮
+0 ]
+0
+0
+Bước 4: Tính giá trị ma trận 𝑉 =>   𝑉𝑇 
+
+Ʃ =
+
+[
+
+] (𝑚 < 𝑛) 
+
+ (𝑚 ≥ 𝑛) 
+
+Ứng với mỗi trị riêng của 𝐴𝑇𝐴 ta tìm được một vector riêng 𝑣𝑖, từ đó ta được 
+𝑉 = [𝑣1𝑣2 … 𝑣𝑛] =>   𝑉𝑇 
+Bước 5: Tính giá trị ma trận U  
+
+Ứng với mỗi trị riêng của 𝐴𝐴𝑇 ta tìm được một vector riêng 𝑢𝑖, từ đó ta được 
+𝑈 = [𝑢1𝑢2 … 𝑢𝑚] 
+
+Bước 6: => 𝐷ạ𝑛𝑔 𝑘ì 𝑑ị 𝑐ủ𝑎 𝑚𝑎 𝑡𝑟ậ𝑛 𝐴 
+
+𝐴 = 𝑈 ∗ Ʃ ∗ 𝑉𝑇 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+

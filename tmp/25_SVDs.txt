@@ -1,0 +1,83 @@
+Khai triển kỳ dị của ma trận
+
+Ảnh của hình cầu đơn vị qua axtt
+
+Giá trị kỳ dị và vector kỳ dị 
+
+• Giả sử
+• Các giá trị kỳ dị của
+• Các vector kỳ dị trái của
+là các vector đơn vị theo các bán trục của
+ellipsoid AS
+• Các vector kỳ dị phải của
+là các vector trực chuẩn thỏa mãn:     
+
+,,rank.mnAmnAn=12:,,....,0nA12:,,...,nAuuu12:,,....,nAvvviiiAvu=Khai triển kỳ dị của ma trận chữ 
+nhật đứng hạng đủ
+
+• Đặt
+
+• Khi đó:
+
+()121212...,,....,...nnnUuuudiagVvvv===1112221,TiiiTTTnnnAvuinAVUAUVAuvuvuv=====+++Trường hợp hạng không đủ
+
+• Trường hợp
+• Các giá trị kỳ dị:
+• Các vector kỳ dị trái:
+• Các vector kỳ dị phải:
+• Khai triển kỳ dị của ma trận:
+
+,,mnAmnrankArn=12...0r12,,...,ruuu12,,...,rvvv()111...,,...,,,...,mnrrrrrUuudiagVvv===111222TTTTrrrAUVuvuvuv==+++Xác định giá trị kỳ dị 
+và các vector kỳ dị 
+
+• Do đó         là các vector riêng ứng với các giá 
+
+trị riêng khác 0 của
+
+là các giá trị riêng của
+
+là cơ sở trực chuẩn của kgvt 
+
+•
+•
+•
+
+()()2TTTTTAAUVUVVV==ivTAA2iTAA1A=kerA⊥1,iirv=Xác định giá trị kỳ dị 
+và các vector kỳ dị 
+
+• Do đó
+
+là các vector riêng ứng với các giá
+
+trị riêng khác 0 của
+
+là các giá trị riêng của
+
+là cơ sở trực chuẩn của ImA
+
+•
+•
+
+()()2TTTTTAAUVUVUU==iuTAA2iTAA1,iiru=Nghịch đảo suy rộng 
+
+(Pseudo-inverse hoặc Moore-penrose inversse)
+• Giả sử A là ma trận khác 0 với khai triển kỳ dị
+khi đó,                       được gọi là
+là
+ma trận nghịch đảo suy rộng của A
+
+• Trường hợp m > n, rankA = n
+
+†1TAVU−=TAUV=()1††|minTTlsAAAAxAyXzAzyAy−===−=−Khai triển SVD đầy đủ 
+• Bổ sung cơ sở trực chuẩn của không gian con 
+
+riêng ứng với gtr 0 của ma trận
+tương ứng vào V và U. 
+
+()TTAAAASố điều kiện của ma trận 
+
+(Pseudo-inverse hoặc Moore-penrose inversse)
+
+• Giả sử A là ma trận khả nghịch
+
+()yAxyyAxx=+=+1111maxmin1xAyxAyAxyyAxAAxyxycondAAA−−−−===
